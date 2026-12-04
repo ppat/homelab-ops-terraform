@@ -23,6 +23,7 @@ state/backend.
 | [`litellm`](workspaces/litellm) | LiteLLM proxy — models, remote MCP servers, and virtual keys |
 | [`minio-homelab`](workspaces/minio-homelab) | MinIO instance on homelab infra — Terraform state and Authentik media buckets |
 | [`minio-nas`](workspaces/minio-nas) | MinIO instance on NAS — CloudNativePG and Longhorn backup buckets |
+| [`tailscale-relay`](workspaces/tailscale-relay) | Tailscale peer relay VM on Hetzner Cloud |
 | [`versitygw-nas`](workspaces/versitygw-nas) | versitygw object store on NAS — CloudNativePG and Longhorn backup buckets, and their owning accounts |
 
 ### Modules

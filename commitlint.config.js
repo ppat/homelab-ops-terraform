@@ -59,6 +59,7 @@ module.exports = {
         'litellm',
         'minio-homelab',
         'minio-nas',
+        'tailscale-relay',
         'versitygw-nas',
         // terraform dependencies
         'terraform-provider',
