@@ -1,0 +1,7 @@
+#cloud-config
+package_update: true
+package_upgrade: true
+runcmd:
+  - ["sh", "-c", "curl -fsSL https://tailscale.com/install.sh | sh"]
+  - ["tailscale", "up", "--auth-key=${auth_key}", "--hostname=${hostname}", "--advertise-tags=${relay_tag}", "--accept-dns=false", "--ssh"]
+  - ["tailscale", "set", "--relay-server-port=${relay_port}", "--auto-update=true"]
