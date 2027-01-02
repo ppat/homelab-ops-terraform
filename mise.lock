@@ -39,6 +39,10 @@ url = "https://github.com/oven-sh/bun/releases/download/bun-v1.4.4/bun-darwin-aa
 version = "3.3.30"
 backend = "aqua:bridgecrewio/checkov"
 specifiers = ["3.3.30"]
+unsupported_platforms = [
+    "linux-arm64",
+    "linux-arm64-musl",
+]
 
 [tools.checkov."platforms.linux-x64"]
 checksum = "sha256:c797cca544ce6cfc64b3edff2efa6e53982c0d540b6fdcf851f7fcc9bf040e7a"
